@@ -1,0 +1,83 @@
+  body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;    
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: start;
+      align-items: center;
+      background: #121212; /* modern siyah */
+      color: #e0e0e0;      /* açık gri yazılar */
+    }
+
+   h1 {
+  font-size: 64px;
+  font-weight: 900;
+  text-align: center;
+  background: linear-gradient(90deg, #8e00ff, #d000ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; /* gradient yazı efekti */
+  text-shadow: 0 0 10px rgba(142, 0, 255, 0.7),
+               0 0 20px rgba(142, 0, 255, 0.5),
+               0 0 40px rgba(208, 0, 255, 0.4); /* neon parıltı */
+  margin-bottom: 200px;
+  margin-top:50px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  letter-spacing: 2px; /* biraz harf aralığı */
+}
+
+
+    .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 80%;
+      max-width: 850px;
+    }
+
+    button {
+      width: 180px;
+      aspect-ratio: 1 / 1;   /* daire */
+      font-size: 40px;
+      border: none;
+      border-radius: 50%;
+      background: #2c2c2c;   /* koyu gri buton */
+      color: #e0e0e0;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+      transition: all 0.25s ease;
+    }
+
+    button:hover {
+      background: #8e00ff; /* neon yeşil */
+      color: #fff;
+      transform: scale(1.1);
+    box-shadow: 0 6px 18px rgba(142, 0, 255, 0.6);
+    }
+
+    button:active {
+      transform: scale(0.95);
+    }
+
+
+    #warning {
+  color: #00cfff; /* daha koyu neon mavi */
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+  text-shadow:
+       0 0 5px rgba(0, 207, 255, 0.7),
+       0 0 10px rgba(0, 207, 255, 0.5),
+       0 0 20px rgba(0, 207, 255, 0.3);
+  min-height: 24px; /* uyarı ekranda kayma yapmasın */
+  margin-top: 10px;
+}
+
+
+    #value {
+      font-size: 60px;
+      font-weight: bold;
+      color: #8e00ff; /* sayılar da neon yeşil */
+      text-align: center;
+      flex: 1;
+    }
